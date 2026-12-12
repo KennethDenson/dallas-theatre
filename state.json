@@ -1,6 +1,6 @@
 {
- "stamp": "098c99b66a3eeadd808576fded44ec4dc22108a5",
- "updated": "2026-12-11T09:21:34.667254-06:00",
+ "stamp": "0b0b7638c481d62c36ae6c254744c51f1ca03985",
+ "updated": "2026-12-12T03:45:07.635705-06:00",
  "shows": [
   {
    "company": "Allen Contemporary Theatre",
@@ -40,7 +40,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://amphibianstage.com",
-   "note": "Main Stage season opener; stage adaptation of the film"
+   "note": "Main Stage, 28th season opener"
   },
   {
    "company": "Amphibian Stage",
@@ -50,7 +50,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://amphibianstage.com",
-   "note": "Main Stage season"
+   "note": "Main Stage"
   },
   {
    "company": "Amphibian Stage",
@@ -60,7 +60,7 @@
    "venue": "",
    "premiere": "world",
    "website": "https://amphibianstage.com",
-   "note": "Main Stage season"
+   "note": "Main Stage; by Mallory Jane Weiss"
   },
   {
    "company": "Amphibian Stage",
@@ -70,7 +70,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://amphibianstage.com",
-   "note": "Co-production with Theatre TCU; season year inferred from season order"
+   "note": "Co-production with Theatre TCU"
   },
   {
    "company": "Art Centre Theatre (Plano)",
@@ -140,7 +140,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://basshall.com",
-   "note": "Broadway at the Bass add-on show"
+   "note": "Add-on show; Broadway at the Bass 2026-2027; already ended as of 2026-12-12"
   },
   {
    "company": "Bass Performance Hall (Performing Arts Fort Worth)",
@@ -150,7 +150,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://basshall.com",
-   "note": "Broadway at the Bass add-on show"
+   "note": "Add-on show; Broadway at the Bass 2026-2027"
   },
   {
    "company": "Bass Performance Hall (Performing Arts Fort Worth)",
@@ -237,7 +237,7 @@
    "title": "The Notebook",
    "start_date": "2027-01-12",
    "end_date": "2027-01-24",
-   "venue": "Winspear Opera House",
+   "venue": "Winspear",
    "premiere": "",
    "website": "https://broadwaydallas.org",
    "note": ""
@@ -285,19 +285,19 @@
   {
    "company": "Broadway Dallas",
    "title": "Dr. Seuss' How the Grinch Stole Christmas! The Musical",
-   "start_date": "2027-11-25",
-   "end_date": "2027-11-29",
+   "start_date": "2026-11-25",
+   "end_date": "2026-11-29",
    "venue": "Music Hall at Fair Park",
    "premiere": "",
    "website": "https://broadwaydallas.org",
-   "note": "Listed after June 2027 in season order, so read as November 2027"
+   "note": "Holiday run listed at end of season list"
   },
   {
    "company": "Broadway Dallas",
    "title": "Hadestown",
    "start_date": "2027-03-30",
    "end_date": "2027-04-04",
-   "venue": "Winspear Opera House",
+   "venue": "Winspear",
    "premiere": "",
    "website": "https://broadwaydallas.org",
    "note": "Add-on show"
@@ -307,7 +307,7 @@
    "title": "BEETLEJUICE",
    "start_date": "2027-04-28",
    "end_date": "2027-05-02",
-   "venue": "Winspear Opera House",
+   "venue": "Winspear",
    "premiere": "",
    "website": "https://broadwaydallas.org",
    "note": "Add-on show"
@@ -414,23 +414,23 @@
   },
   {
    "company": "Fair Assembly",
-   "title": "A Midsummer Night's Dream",
+   "title": "UnTangled Shakespeare Festival: A Midsummer Night's Dream and Macbeth",
    "start_date": "2027-01-04",
    "end_date": "2027-01-04",
    "venue": "",
    "premiere": "",
    "website": "https://fairassembly.com",
-   "note": "Part of the UnTangled Shakespeare Festival (in partnership w/ Fair Assembly). Line lists both plays for January 4 and 5, 2027; paired here as Midsummer on Jan 4 and Macbeth on Jan 5. If both plays run both nights, that needs confirming."
+   "note": "Listing gives Jan 4 and 5, 2027 for the festival as a whole without pairing each play to a night; one entry per night used."
   },
   {
    "company": "Fair Assembly",
-   "title": "Macbeth",
+   "title": "UnTangled Shakespeare Festival: A Midsummer Night's Dream and Macbeth",
    "start_date": "2027-01-05",
    "end_date": "2027-01-05",
    "venue": "",
    "premiere": "",
    "website": "https://fairassembly.com",
-   "note": "Part of the UnTangled Shakespeare Festival (in partnership w/ Fair Assembly). See note on A Midsummer Night's Dream re: date pairing."
+   "note": "Listing gives Jan 4 and 5, 2027 for the festival as a whole without pairing each play to a night; one entry per night used."
   },
   {
    "company": "The Firehouse Theatre",
@@ -440,7 +440,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://thefirehousetheatre.com",
-   "note": "Currently running."
+   "note": ""
   },
   {
    "company": "The Fleetwood Project (Mansfield)",
@@ -510,47 +510,47 @@
    "venue": "",
    "premiere": "",
    "website": "https://jubileetheatre.org",
-   "note": "Season 45."
+   "note": "Listed as Season 45."
   },
   {
    "company": "Kitchen Dog Theater",
    "title": "Equivocation",
    "start_date": "2027-02-04",
    "end_date": "2027-02-28",
-   "venue": "4774 Algiers, Dallas",
+   "venue": "",
    "premiere": "",
    "website": "https://kitchendogtheater.org",
-   "note": "Company's new home per the line. Season 36."
+   "note": "Company's new home is listed as 4774 Algiers, Dallas, but not tied to this specific show, so venue left blank. Season 36."
   },
   {
    "company": "Kitchen Dog Theater",
    "title": "D-PAC PUP Fest",
    "start_date": "2027-06-06",
    "end_date": "2027-06-06",
-   "venue": "4774 Algiers, Dallas",
+   "venue": "",
    "premiere": "",
    "website": "https://kitchendogtheater.org",
-   "note": "Single-night event."
+   "note": "Single night."
   },
   {
    "company": "Kitchen Dog Theater",
    "title": "New Works Festival 2027",
    "start_date": "2027-06-13",
    "end_date": "2027-06-13",
-   "venue": "4774 Algiers, Dallas",
+   "venue": "",
    "premiere": "",
    "website": "https://kitchendogtheater.org",
-   "note": "One of two listed nights (June 13 & June 27)."
+   "note": "One entry per listed night."
   },
   {
    "company": "Kitchen Dog Theater",
    "title": "New Works Festival 2027",
    "start_date": "2027-06-27",
    "end_date": "2027-06-27",
-   "venue": "4774 Algiers, Dallas",
+   "venue": "",
    "premiere": "",
    "website": "https://kitchendogtheater.org",
-   "note": "One of two listed nights (June 13 & June 27)."
+   "note": "One entry per listed night."
   },
   {
    "company": "Lakeside Community Theatre (The Colony)",
@@ -650,7 +650,7 @@
    "venue": "Lyric Studio (1170 Quaker St., Dallas)",
    "premiere": "",
    "website": "https://lyricstage.org",
-   "note": ""
+   "note": "Lyric's 32nd season is TBA, so no further dates."
   },
   {
    "company": "Mainstage Irving-Las Colinas",
@@ -660,7 +660,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://mainstageirving.com",
-   "note": "'STAGE to SCREEN' season."
+   "note": "Season of 'STAGE to SCREEN' classics."
   },
   {
    "company": "Mainstage Irving-Las Colinas",
@@ -670,7 +670,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://mainstageirving.com",
-   "note": "'STAGE to SCREEN' season."
+   "note": "Season of 'STAGE to SCREEN' classics."
   },
   {
    "company": "Mainstage Irving-Las Colinas",
@@ -680,7 +680,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://mainstageirving.com",
-   "note": "'STAGE to SCREEN' season."
+   "note": "Season of 'STAGE to SCREEN' classics."
   },
   {
    "company": "Mainstage Irving-Las Colinas",
@@ -690,7 +690,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://mainstageirving.com",
-   "note": "'STAGE to SCREEN' season."
+   "note": "Season of 'STAGE to SCREEN' classics."
   },
   {
    "company": "Mesquite Arts Theatre",
@@ -740,7 +740,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://pocketsandwich.com",
-   "note": "Other nights (improv, music, adult comedy) are listed only as 'watch schedule' with no dates"
+   "note": "Other offerings (improv, music, adult comedy, TBA shows) have no concrete dates and were skipped."
   },
   {
    "company": "Richardson Theatre Centre",
@@ -749,8 +749,8 @@
    "end_date": "2026-12-20",
    "venue": "",
    "premiere": "",
-   "website": "https://richardsontheatrecentre",
-   "note": "Listing gives no domain extension for the website; verify the URL"
+   "website": "",
+   "note": "Listing gives the website only as 'richardsontheatrecentre' with no domain, so the website was left blank rather than guessed."
   },
   {
    "company": "Rockwall Community Playhouse",
@@ -770,7 +770,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://rockwallcommunityplayhouse.org",
-   "note": "Listed as upcoming next season"
+   "note": "Listed as upcoming next year."
   },
   {
    "company": "Rover Dramawerks (Plano)",
@@ -780,7 +780,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://roverdramawerks.com",
-   "note": "2027 season"
+   "note": "2027 season."
   },
   {
    "company": "Rover Dramawerks (Plano)",
@@ -790,7 +790,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://roverdramawerks.com",
-   "note": "2027 season"
+   "note": "2027 season."
   },
   {
    "company": "Rover Dramawerks (Plano)",
@@ -800,7 +800,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://roverdramawerks.com",
-   "note": "2027 season"
+   "note": "2027 season."
   },
   {
    "company": "Rover Dramawerks (Plano)",
@@ -810,7 +810,7 @@
    "venue": "",
    "premiere": "world",
    "website": "https://roverdramawerks.com",
-   "note": "2027 season"
+   "note": "2027 season."
   },
   {
    "company": "Rover Dramawerks (Plano)",
@@ -820,7 +820,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://roverdramawerks.com",
-   "note": "2027 season"
+   "note": "2027 season."
   },
   {
    "company": "Rover Dramawerks (Plano)",
@@ -830,14 +830,14 @@
    "venue": "",
    "premiere": "",
    "website": "https://roverdramawerks.com",
-   "note": "2027 season"
+   "note": "2027 season."
   },
   {
    "company": "Second Chance Players",
    "title": "Bare: A Pop Opera",
    "start_date": "2027-01-22",
    "end_date": "2027-01-24",
-   "venue": "the Wyly",
+   "venue": "The Wyly",
    "premiere": "",
    "website": "https://secondchanceplayers.org",
    "note": ""
@@ -850,17 +850,17 @@
    "venue": "",
    "premiere": "",
    "website": "https://secondthoughttheatre.com",
-   "note": "Co-production with W. Stage West"
+   "note": "Co-production with W. Stage West."
   },
   {
    "company": "Shakespeare Dallas",
    "title": "Richard II",
    "start_date": "2027-01-22",
    "end_date": "2027-01-31",
-   "venue": "Theatre Three's arena stage",
+   "venue": "Theatre Three (arena stage)",
    "premiere": "",
-   "website": "https://shakespearedallas.org",
-   "note": "Shakespeare in the Round"
+   "website": "https://shakespeardallas.org",
+   "note": "Part of the 'Shakespeare in the Round' series."
   },
   {
    "company": "Soul Rep Theatre",
@@ -870,7 +870,7 @@
    "venue": "South Dallas Cultural Center",
    "premiere": "",
    "website": "https://soulrep.org",
-   "note": ""
+   "note": "Keli Goff; directed by Guinea Bennett Price"
   },
   {
    "company": "Soul Rep Theatre",
@@ -880,7 +880,7 @@
    "venue": "Bryant Hall",
    "premiere": "",
    "website": "https://soulrep.org",
-   "note": ""
+   "note": "Zora Howard; directed by Khira Hailey"
   },
   {
    "company": "Stage West",
@@ -890,7 +890,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://stagewest.org",
-   "note": "Season extra, back by audience demand. Season 48."
+   "note": "Season 48 extra, back by audience demand"
   },
   {
    "company": "Stage West",
@@ -900,7 +900,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://stagewest.org",
-   "note": "Co-production with Second Thought. Season 48."
+   "note": "Season 48; co-production with Second Thought"
   },
   {
    "company": "Stage West",
@@ -910,7 +910,7 @@
    "venue": "",
    "premiere": "world",
    "website": "https://stagewest.org",
-   "note": "Season 48."
+   "note": "Season 48"
   },
   {
    "company": "Stage West",
@@ -920,7 +920,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://stagewest.org",
-   "note": "Season 48."
+   "note": "Season 48"
   },
   {
    "company": "Stage West",
@@ -930,7 +930,7 @@
    "venue": "",
    "premiere": "regional",
    "website": "https://stagewest.org",
-   "note": "Season 48."
+   "note": "Season 48"
   },
   {
    "company": "Stage West",
@@ -940,7 +940,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://stagewest.org",
-   "note": "Season 48."
+   "note": "Season 48"
   },
   {
    "company": "Stolen Shakespeare Guild",
@@ -960,7 +960,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://theatrearlington.org",
-   "note": ""
+   "note": "By Steven D. Morris"
   },
   {
    "company": "Theatre Denton",
@@ -980,7 +980,7 @@
    "venue": "Main stage",
    "premiere": "",
    "website": "https://theatre3dallas.com",
-   "note": ""
+   "note": "Parody by Matt Lyle"
   },
   {
    "company": "Theatre Three",
@@ -990,7 +990,7 @@
    "venue": "Main stage",
    "premiere": "",
    "website": "https://theatre3dallas.com",
-   "note": ""
+   "note": "Season 2026-2027"
   },
   {
    "company": "Theatre Three",
@@ -1000,7 +1000,7 @@
    "venue": "Main stage",
    "premiere": "",
    "website": "https://theatre3dallas.com",
-   "note": ""
+   "note": "Season 2026-2027"
   },
   {
    "company": "Theatre Three",
@@ -1010,7 +1010,7 @@
    "venue": "Downstairs @ Theatre Too",
    "premiere": "",
    "website": "https://theatre3dallas.com",
-   "note": ""
+   "note": "Season 2026-2027"
   },
   {
    "company": "Theatre Three",
@@ -1020,7 +1020,7 @@
    "venue": "Downstairs @ Theatre Too",
    "premiere": "",
    "website": "https://theatre3dallas.com",
-   "note": ""
+   "note": "Season 2026-2027"
   },
   {
    "company": "Undermain Theatre",
@@ -1030,17 +1030,17 @@
    "venue": "",
    "premiere": "regional",
    "website": "https://www.undermain.org",
-   "note": "Season 43."
+   "note": "Season 43"
   },
   {
    "company": "Undermain Theatre",
-   "title": "The Two-Character Play (aka Out Cry)",
+   "title": "The Two-Character Play",
    "start_date": "2027-05-22",
    "end_date": "2027-06-06",
    "venue": "",
    "premiere": "",
    "website": "https://www.undermain.org",
-   "note": "Season 43."
+   "note": "Season 43; Tennessee Williams; also known as Out Cry"
   },
   {
    "company": "Upright Theatre Company",
@@ -1050,7 +1050,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://uprighttheatre.org",
-   "note": "Adult and youth productions."
+   "note": "Adult & youth productions company"
   },
   {
    "company": "Uptown Players",
@@ -1101,16 +1101,6 @@
    "premiere": "",
    "website": "https://www.watertowertheatre.org/",
    "note": ""
-  },
-  {
-   "company": "Broadway Dallas",
-   "title": "Dr. Seuss' How the Grinch Stole Christmas! The Musical",
-   "start_date": "2026-11-25",
-   "end_date": "2026-11-29",
-   "venue": "Music Hall in Fair Park",
-   "premiere": "",
-   "website": "https://broadwaydallas.org",
-   "note": "Holiday special listed at end of season; already closed as of 2026-12-09"
   },
   {
    "company": "Echo Theatre",
