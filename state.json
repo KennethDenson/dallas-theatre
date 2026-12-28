@@ -1,6 +1,6 @@
 {
- "stamp": "1a68611d745c7734543666bd2a915abca7cf33f4",
- "updated": "2026-12-27T16:26:48.883334-06:00",
+ "stamp": "6979370343e0c0797a9fd02d65e459ca5e91e328",
+ "updated": "2026-12-28T00:54:27.539179-06:00",
  "shows": [
   {
    "company": "Allen Contemporary Theatre",
@@ -30,7 +30,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://amphibianstage.com",
-   "note": "Main Stage, 28th season"
+   "note": "Main Stage, 28th season; stage adaptation of the film"
   },
   {
    "company": "Amphibian Stage",
@@ -60,7 +60,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://amphibianstage.com",
-   "note": "Co-production with Theatre TCU"
+   "note": "Main Stage, 28th season; co-production with Theatre TCU"
   },
   {
    "company": "ATTPAC",
@@ -245,12 +245,12 @@
   {
    "company": "Broadway Dallas",
    "title": "Dr. Seuss' How the Grinch Stole Christmas! The Musical",
-   "start_date": "2026-11-25",
-   "end_date": "2026-11-29",
+   "start_date": "2027-11-25",
+   "end_date": "2027-11-29",
    "venue": "Music Hall in Fair Park",
    "premiere": "",
    "website": "https://broadwaydallas.org",
-   "note": "Holiday show listed at the end of the season; read as Nov 2026 since it is the separate holiday list"
+   "note": "Listed after the June 2027 show, so November 2027"
   },
   {
    "company": "Broadway Dallas",
@@ -280,7 +280,7 @@
    "venue": "Music Hall in Fair Park",
    "premiere": "",
    "website": "https://broadwaydallas.org",
-   "note": "Add-on show"
+   "note": "Add-on show; no venue noted, so the default Music Hall in Fair Park is assumed"
   },
   {
    "company": "Dallas Theater Center",
@@ -290,7 +290,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://dallastheatercenter.org",
-   "note": "Running now"
+   "note": "2026-2027 season; run ends before today"
   },
   {
    "company": "Dallas Theater Center",
@@ -340,7 +340,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://fairassembly.com",
-   "note": "UnTangled Shakespeare Festival (in partnership w/ Fair Assembly). Line gives both plays on January 4 and 5; assumed each play runs on both nights."
+   "note": "UnTangled Shakespeare Festival (in partnership w/ Fair Assembly). Line lists both shows with 'January 4 and 5', so each show is entered for both nights."
   },
   {
    "company": "Fair Assembly",
@@ -350,7 +350,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://fairassembly.com",
-   "note": "UnTangled Shakespeare Festival (in partnership w/ Fair Assembly). Line gives both plays on January 4 and 5; assumed each play runs on both nights."
+   "note": "UnTangled Shakespeare Festival (in partnership w/ Fair Assembly). Line lists both shows with 'January 4 and 5', so each show is entered for both nights."
   },
   {
    "company": "Fair Assembly",
@@ -360,7 +360,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://fairassembly.com",
-   "note": "UnTangled Shakespeare Festival (in partnership w/ Fair Assembly). Line gives both plays on January 4 and 5; assumed each play runs on both nights."
+   "note": "UnTangled Shakespeare Festival (in partnership w/ Fair Assembly). Line lists both shows with 'January 4 and 5', so each show is entered for both nights."
   },
   {
    "company": "Fair Assembly",
@@ -370,7 +370,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://fairassembly.com",
-   "note": "UnTangled Shakespeare Festival (in partnership w/ Fair Assembly). Line gives both plays on January 4 and 5; assumed each play runs on both nights."
+   "note": "UnTangled Shakespeare Festival (in partnership w/ Fair Assembly). Line lists both shows with 'January 4 and 5', so each show is entered for both nights."
   },
   {
    "company": "Garland Civic Theatre",
@@ -390,7 +390,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://garlandcivic.org",
-   "note": "Year inferred from season order."
+   "note": ""
   },
   {
    "company": "Garland Civic Theatre",
@@ -400,7 +400,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://garlandcivic.org",
-   "note": "Year inferred from season order."
+   "note": ""
   },
   {
    "company": "Kitchen Dog Theater",
@@ -410,7 +410,7 @@
    "venue": "4774 Algiers, Dallas",
    "premiere": "",
    "website": "https://kitchendogtheater.org",
-   "note": "Season 36 by Bill Cain. Company's new home per the line."
+   "note": "Season 36. Venue taken from the company's new-home note in the line."
   },
   {
    "company": "Kitchen Dog Theater",
@@ -420,7 +420,7 @@
    "venue": "4774 Algiers, Dallas",
    "premiere": "",
    "website": "https://kitchendogtheater.org",
-   "note": "Festival listed in the season. Company's new home per the line."
+   "note": "Festival, listed as add-on to Season 36. Venue taken from the company's new-home note in the line."
   },
   {
    "company": "Kitchen Dog Theater",
@@ -430,7 +430,7 @@
    "venue": "4774 Algiers, Dallas",
    "premiere": "",
    "website": "https://kitchendogtheater.org",
-   "note": "Company's new home per the line."
+   "note": "Festival. Venue taken from the company's new-home note in the line."
   },
   {
    "company": "Kitchen Dog Theater",
@@ -440,7 +440,7 @@
    "venue": "4774 Algiers, Dallas",
    "premiere": "",
    "website": "https://kitchendogtheater.org",
-   "note": "Company's new home per the line."
+   "note": "Festival. Venue taken from the company's new-home note in the line."
   },
   {
    "company": "Lakeside Community Theatre (The Colony)",
@@ -500,7 +500,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://lewisvilleplayhouse.org",
-   "note": "Year inferred from season order."
+   "note": ""
   },
   {
    "company": "Lewisville Playhouse",
@@ -510,7 +510,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://lewisvilleplayhouse.org",
-   "note": "Year inferred from season order."
+   "note": ""
   },
   {
    "company": "Lewisville Playhouse",
@@ -520,7 +520,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://lewisvilleplayhouse.org",
-   "note": "Year inferred from season order."
+   "note": ""
   },
   {
    "company": "Mainstage Irving-Las Colinas",
@@ -530,7 +530,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://mainstageirving.com",
-   "note": "Part of a 'STAGE to SCREEN' classics season."
+   "note": "'STAGE to SCREEN' season"
   },
   {
    "company": "Mainstage Irving-Las Colinas",
@@ -540,7 +540,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://mainstageirving.com",
-   "note": "Part of a 'STAGE to SCREEN' classics season. Year inferred from season order."
+   "note": "'STAGE to SCREEN' season"
   },
   {
    "company": "Mainstage Irving-Las Colinas",
@@ -550,7 +550,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://mainstageirving.com",
-   "note": "Part of a 'STAGE to SCREEN' classics season. Year inferred from season order."
+   "note": "'STAGE to SCREEN' season"
   },
   {
    "company": "Mainstage Irving-Las Colinas",
@@ -560,7 +560,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://mainstageirving.com",
-   "note": "Part of a 'STAGE to SCREEN' classics season. Year inferred from season order."
+   "note": "'STAGE to SCREEN' season"
   },
   {
    "company": "Rockwall Community Playhouse",
@@ -637,40 +637,40 @@
    "title": "Bare: A Pop Opera",
    "start_date": "2027-01-22",
    "end_date": "2027-01-24",
-   "venue": "The Wyly",
+   "venue": "Wyly",
    "premiere": "",
    "website": "https://secondchanceplayers.org",
-   "note": "Year inferred as 2027 from the January date"
+   "note": ""
   },
   {
    "company": "Shakespeare Dallas",
    "title": "Richard II",
    "start_date": "2027-01-22",
    "end_date": "2027-01-31",
-   "venue": "Theatre Three",
+   "venue": "Theatre Three arena stage",
    "premiere": "",
    "website": "https://shakespearedallas.org",
-   "note": "Winter \"Shakespeare in the Round\" on Theatre Three's arena stage"
+   "note": "Shakespeare in the Round winter production"
   },
   {
    "company": "Soul Rep Theatre",
-   "title": "The Glorious World of Crowns, Kinks and Curls",
+   "title": "Keli Goff's The Glorious World of Crowns, Kinks and Curls",
    "start_date": "2027-01-29",
    "end_date": "2027-02-14",
    "venue": "South Dallas Cultural Center",
    "premiere": "",
    "website": "https://soulrep.org",
-   "note": "Written by Keli Goff; directed by Guinea Bennett Price"
+   "note": ""
   },
   {
    "company": "Soul Rep Theatre",
-   "title": "Stew",
+   "title": "Zora Howard's Stew",
    "start_date": "2027-04-23",
    "end_date": "2027-05-09",
    "venue": "Bryant Hall",
    "premiere": "",
    "website": "https://soulrep.org",
-   "note": "Written by Zora Howard; directed by Khira Hailey"
+   "note": ""
   },
   {
    "company": "Stage West",
@@ -774,13 +774,13 @@
   },
   {
    "company": "Undermain Theatre",
-   "title": "The Two-Character Play",
+   "title": "Tennessee Williams' The Two-Character Play",
    "start_date": "2027-05-22",
    "end_date": "2027-06-06",
    "venue": "",
    "premiere": "",
    "website": "https://www.undermain.org",
-   "note": "Season 43; also known as Out Cry; by Tennessee Williams"
+   "note": "Also known as Out Cry; Season 43"
   },
   {
    "company": "Uptown Players",
@@ -821,6 +821,16 @@
    "premiere": "",
    "website": "https://www.watertowertheatre.org/",
    "note": ""
+  },
+  {
+   "company": "Broadway Dallas",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas! The Musical",
+   "start_date": "2026-11-25",
+   "end_date": "2026-11-29",
+   "venue": "Music Hall in Fair Park",
+   "premiere": "",
+   "website": "https://broadwaydallas.org",
+   "note": "Holiday show listed at the end of the season; read as Nov 2026 since it is the separate holiday list"
   },
   {
    "company": "Casa Manana",
