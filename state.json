@@ -1,6 +1,6 @@
 {
- "stamp": "0ac252a5c648e154e9ca7e0bc602d39e1f8dd2d0",
- "updated": "2027-01-01T14:00:03.084227-06:00",
+ "stamp": "36c5370a19602c353c925763c1bcc640585b1f38",
+ "updated": "2027-01-02T00:41:57.784926-06:00",
  "shows": [
   {
    "company": "Allen Contemporary Theatre",
@@ -30,7 +30,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://amphibianstage.com",
-   "note": "Main Stage season opener"
+   "note": ""
   },
   {
    "company": "Amphibian Stage",
@@ -40,7 +40,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://amphibianstage.com",
-   "note": "Main Stage"
+   "note": ""
   },
   {
    "company": "Amphibian Stage",
@@ -50,7 +50,7 @@
    "venue": "",
    "premiere": "world",
    "website": "https://amphibianstage.com",
-   "note": "Main Stage"
+   "note": ""
   },
   {
    "company": "Amphibian Stage",
@@ -350,7 +350,27 @@
    "venue": "",
    "premiere": "",
    "website": "https://fairassembly.com",
-   "note": "UnTangled Shakespeare Festival (in partnership w/ Fair Assembly). Line pairs two titles with two dates; assumed A Midsummer Night's Dream on Jan 4 and Macbeth on Jan 5."
+   "note": "UnTangled Shakespeare Festival (in partnership w/ Fair Assembly)"
+  },
+  {
+   "company": "Fair Assembly",
+   "title": "A Midsummer Night's Dream",
+   "start_date": "2027-01-05",
+   "end_date": "2027-01-05",
+   "venue": "",
+   "premiere": "",
+   "website": "https://fairassembly.com",
+   "note": "UnTangled Shakespeare Festival (in partnership w/ Fair Assembly)"
+  },
+  {
+   "company": "Fair Assembly",
+   "title": "Macbeth",
+   "start_date": "2027-01-04",
+   "end_date": "2027-01-04",
+   "venue": "",
+   "premiere": "",
+   "website": "https://fairassembly.com",
+   "note": "UnTangled Shakespeare Festival (in partnership w/ Fair Assembly)"
   },
   {
    "company": "Fair Assembly",
@@ -360,7 +380,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://fairassembly.com",
-   "note": "UnTangled Shakespeare Festival (in partnership w/ Fair Assembly). Assumed Jan 5 (see A Midsummer Night's Dream note)."
+   "note": "UnTangled Shakespeare Festival (in partnership w/ Fair Assembly)"
   },
   {
    "company": "Garland Civic Theatre",
@@ -400,7 +420,7 @@
    "venue": "4774 Algiers, Dallas",
    "premiere": "",
    "website": "https://kitchendogtheater.org",
-   "note": "Season 36. Line says company is in its new home at 4774 Algiers; venue applied to all of its entries."
+   "note": "Season 36; company's new home address given in the line"
   },
   {
    "company": "Kitchen Dog Theater",
@@ -410,7 +430,7 @@
    "venue": "4774 Algiers, Dallas",
    "premiere": "",
    "website": "https://kitchendogtheater.org",
-   "note": "Single night."
+   "note": "Festival; company's new home address given in the line"
   },
   {
    "company": "Kitchen Dog Theater",
@@ -420,7 +440,7 @@
    "venue": "4774 Algiers, Dallas",
    "premiere": "",
    "website": "https://kitchendogtheater.org",
-   "note": "One of two listed nights (June 13 & June 27)."
+   "note": "Festival; company's new home address given in the line"
   },
   {
    "company": "Kitchen Dog Theater",
@@ -430,7 +450,7 @@
    "venue": "4774 Algiers, Dallas",
    "premiere": "",
    "website": "https://kitchendogtheater.org",
-   "note": "One of two listed nights (June 13 & June 27)."
+   "note": "Festival; company's new home address given in the line"
   },
   {
    "company": "Lakeside Community Theatre (The Colony)",
@@ -520,7 +540,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://mainstageirving.com",
-   "note": "Part of a 'STAGE to SCREEN' classics season"
+   "note": "'STAGE to SCREEN' season"
   },
   {
    "company": "Mainstage Irving-Las Colinas",
@@ -530,7 +550,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://mainstageirving.com",
-   "note": "Part of a 'STAGE to SCREEN' classics season"
+   "note": "'STAGE to SCREEN' season"
   },
   {
    "company": "Mainstage Irving-Las Colinas",
@@ -540,7 +560,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://mainstageirving.com",
-   "note": "Part of a 'STAGE to SCREEN' classics season"
+   "note": "'STAGE to SCREEN' season"
   },
   {
    "company": "Mainstage Irving-Las Colinas",
@@ -550,7 +570,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://mainstageirving.com",
-   "note": "Part of a 'STAGE to SCREEN' classics season"
+   "note": "'STAGE to SCREEN' season"
   },
   {
    "company": "Rockwall Community Playhouse",
@@ -627,7 +647,7 @@
    "title": "Bare: A Pop Opera",
    "start_date": "2027-01-22",
    "end_date": "2027-01-24",
-   "venue": "Wyly",
+   "venue": "The Wyly",
    "premiere": "",
    "website": "https://secondchanceplayers.org",
    "note": ""
@@ -640,7 +660,7 @@
    "venue": "Theatre Three (arena stage)",
    "premiere": "",
    "website": "https://shakespearedallas.org",
-   "note": "Winter-time Shakespeare in the Round"
+   "note": "Shakespeare in the Round winter production"
   },
   {
    "company": "Soul Rep Theatre",
@@ -650,7 +670,7 @@
    "venue": "South Dallas Cultural Center",
    "premiere": "",
    "website": "https://soulrep.org",
-   "note": ""
+   "note": "Keli Goff; dir. Guinea Bennett Price"
   },
   {
    "company": "Soul Rep Theatre",
@@ -660,7 +680,7 @@
    "venue": "Bryant Hall",
    "premiere": "",
    "website": "https://soulrep.org",
-   "note": ""
+   "note": "Zora Howard; dir. Khira Hailey"
   },
   {
    "company": "Stage West",
@@ -670,7 +690,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://stagewest.org",
-   "note": "Season 48 (2026-2027); co-production with Second Thought Theatre & Waterhole Collective"
+   "note": "Season 48; co-production with Second Thought Theatre & Waterhole Collective"
   },
   {
    "company": "Stage West",
@@ -680,7 +700,7 @@
    "venue": "",
    "premiere": "world",
    "website": "https://stagewest.org",
-   "note": "Season 48 (2026-2027)"
+   "note": "Season 48"
   },
   {
    "company": "Stage West",
@@ -690,7 +710,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://stagewest.org",
-   "note": "Season 48 (2026-2027)"
+   "note": "Season 48"
   },
   {
    "company": "Stage West",
@@ -700,7 +720,7 @@
    "venue": "",
    "premiere": "regional",
    "website": "https://stagewest.org",
-   "note": "Season 48 (2026-2027)"
+   "note": "Season 48"
   },
   {
    "company": "Stage West",
@@ -710,7 +730,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://stagewest.org",
-   "note": "Season 48 (2026-2027)"
+   "note": "Season 48"
   },
   {
    "company": "Theatre Three",
@@ -740,7 +760,7 @@
    "venue": "Downstairs @ Theatre Too",
    "premiere": "",
    "website": "https://theatre3dallas.com",
-   "note": "Season 2026-2027"
+   "note": ""
   },
   {
    "company": "Theatre Three",
@@ -750,7 +770,7 @@
    "venue": "Downstairs @ Theatre Too",
    "premiere": "",
    "website": "https://theatre3dallas.com",
-   "note": "Season 2026-2027"
+   "note": ""
   },
   {
    "company": "Undermain Theatre",
@@ -770,7 +790,7 @@
    "venue": "",
    "premiere": "",
    "website": "https://www.undermain.org",
-   "note": "Season 43; also known as Out Cry"
+   "note": "Season 43; Tennessee Williams; also known as Out Cry"
   },
   {
    "company": "Uptown Players",
